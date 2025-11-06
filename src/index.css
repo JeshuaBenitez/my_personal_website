@@ -1,0 +1,67 @@
+:root {
+  --morado: #6D28D9;
+  --azul: #3B82F6;
+  --lila: #C084FC;
+  --negro: #0F0F0F;
+  --blanco: #FFFFFF;
+  --bg-soft: #F7F7FB;
+}
+
+html, body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg-soft);
+  color: var(--negro);
+  margin: 0;
+  padding: 0;
+}
+
+.section {
+  padding: 72px 0;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.btn-primary {
+  background-color: var(--morado);
+  border-color: var(--morado);
+}
+
+.btn-primary:hover {
+  filter: brightness(0.95);
+}
+
+.btn-outline-primary {
+  color: var(--morado);
+  border-color: var(--morado);
+}
+
+.btn-outline-primary:hover {
+  background: var(--morado);
+  color: var(--blanco);
+}
+
+.badge-tech {
+  background: var(--azul);
+}
+
+.card-border-lila {
+  border: 1px solid rgba(192, 132, 252, .45);
+}
+
+.link-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+:focus-visible {
+  outline: 3px solid var(--azul);
+  outline-offset: 2px;
+}
+
+.btn + .btn {
+  margin-left: .5rem;
+}
